@@ -1,0 +1,6 @@
+{
+  "name": "Portfólio Isabelly - Colégio Estadual Unidade Polo",
+  "description": "Portfólio de Desenvolvimento de Sistemas de Isabelly Ramos dos Santos e página do Colégio Estadual Unidade Polo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
